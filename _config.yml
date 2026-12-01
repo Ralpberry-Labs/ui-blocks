@@ -1,0 +1,6 @@
+title: "UI Blocks: Free Copy-Paste React + Tailwind CSS Blocks for Heroes, Pricing, Dashboards and Forms"
+description: "UI blocks for React and Tailwind CSS v4: free copy-paste heroes, pricing tables, dashboard layouts, charts, data tables, sign-in and contact forms. Open code you own, accessible, dark mode, MIT, with a live preview."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

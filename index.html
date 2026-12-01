@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UI Blocks - Free React + Tailwind CSS Blocks (Copy and Paste)</title>
+  <meta name="description" content="Free copy-paste React and Tailwind CSS v4 blocks: heroes, pricing, dashboards, tables, charts and forms. Accessible, dark mode, MIT licensed." />
+  <!-- Tailwind's browser build styles the preview at runtime. In your app, use Tailwind's Vite/PostCSS/CLI setup. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @custom-variant dark (&:where(.dark, .dark *));
+  </style>
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.classList.toggle('dark', dark);
+    })();
+  </script>
+</head>
+<body class="bg-zinc-50 text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
+  <div id="root"></div>
+  <noscript>The preview needs JavaScript. The block source files are in the blocks/ folder.</noscript>
+  <script type="module" src="assets/preview.js"></script>
+</body>
+</html>
